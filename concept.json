@@ -2,7 +2,7 @@
   "slug": "onchain-postcard",
   "name": "Onchain Postcard",
   "kind": "art",
-  "description": "Compose a signed postcard artifact with message, sender, place, and timestamp.",
+  "description": "Static browser tool that wraps a message in a SHA-256 hashed JSON envelope (content, a fixed render label, createdAt) with a 4,096-byte Solana v1 meter. It has no sender or place fields, signs nothing and posts nothing to a chain.",
   "chain": "Solana",
   "transactionVersion": 1,
   "maxTransactionBytes": 4096,

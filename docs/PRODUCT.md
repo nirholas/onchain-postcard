@@ -2,7 +2,7 @@
 
 ## Job to be done
 
-Compose a signed postcard artifact with message, sender, place, and timestamp.
+Wrap a message in a hashed JSON envelope (`content`, a fixed `render` label, `createdAt`) and show how it sizes against the 4,096-byte Solana transaction v1 limit. It has no sender or place fields and signs and posts nothing.
 
 ## User flow
 
